@@ -32,11 +32,20 @@ visionnav-ros2-car/  ai-robot-vision-slam/  sp500-stock-analysis/
 | 🗺️ **[ai-robot-vision-slam](https://github.com/theogreson/ai-robot-vision-slam)** | Mecanum robot with a 360° LiDAR in Gazebo, mapping an unknown room with slam_toolbox | ROS 2 · Gazebo · SLAM |
 | 📊 **[sp500-stock-analysis](https://github.com/theogreson/sp500-stock-analysis)** | 5 years of S&P 500 daily data (505 companies): volatility, correlations, next-day prediction | pandas · scikit-learn |
 
+### 🤝 Collaborations
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🎬 **[IMDB-Sentiment-Analysis](https://github.com/aya-mj/IMDB-Sentiment-Analysis)** with [@aya-mj](https://github.com/aya-mj) | Classifies IMDB movie reviews as positive or negative: text cleaning, TF-IDF features, a neural network | NLTK · scikit-learn · TensorFlow/Keras |
+| 🧑 **[Age_Gender_detection](https://github.com/aya-mj/Age_Gender_detection)** with [@aya-mj](https://github.com/aya-mj) | Real-time age and gender detection from a webcam or an image, with pre-trained deep learning models | OpenCV · deep learning |
+
 ### 🧰 Toolbox
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph">
